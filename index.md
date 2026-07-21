@@ -2,7 +2,7 @@
 layout: default
 ---
 
-Text can be **bold**, _italic_, or ~~strikethrough~~. Netra Patel - 4415611 - Hello How are you ...).
+Netra Patel - 4415611 - Hello How are you 
 
 [Link to another page](./another-page.html).
 
